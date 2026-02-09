@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>STHALA, HAMPI | A Place That Endures</title>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link href="https://fonts.googleapis.com/css2?family=Libre+Baskerville:wght@400;700&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+:root{
+  --stone:#6E6A63;
+  --sand:#F3EDE4;
+  --soft:#E6DED2;
+  --footer:#d6cbb8;
+}
+
+*{margin:0;padding:0;box-sizing:border-box;}
+
+body{
+  font-family:Inter,sans-serif;
+  color:var(--stone);
+  line-height:1.95;
+  background:var(--sand);
+}
+
+/* HEADER */
+header{
+  padding:30px 80px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  background:#fff;
+  position:sticky;
+  top:0;
+  z-index:10;
+}
+
+.logo img{height:80px;}
+
+nav a{
+  margin-left:26px;
+  text-decoration:none;
+  font-size:14px;
+  color:var(--stone);
+}
+
+nav a:last-child{
+  padding:8px 16px;
+  border:1px solid var(--stone);
+}
+
+/* SECTIONS */
+section{
+  padding:100px 80px;
+  margin:60px 0;
+  background:var(--soft);
+}
+
+h1,h2,h3{font-family:'Libre Baskerville',serif;}
+h2{font-size:36px;margin-bottom:28px;}
+
+.split{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:70px;
+  align-items:center;
+}
+
+.grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+  gap:40px;
+}
+
+.card{
+  background:#fff;
+  padding:34px;
+  border:1px solid #ddd;
+}
+
+.card img{
+  height:240px;
+  object-fit:cover;
+  margin-bottom:24px;
+}
+
+.card ul{
+  padding-left:18px;
+  margin-top:14px;
+}
+
+.card ul li{margin-bottom:8px;}
+
+img{width:100%;height:auto;}
+
+/* HERO */
+.hero{
+  height:90vh;
+  background:url("images/hero.jpg") center/cover no-repeat;
+  display:flex;
+  align-items:center;
+  margin:0;
+}
+
+.hero-box{
+  background:rgba(255,255,255,0.92);
+  padding:55px;
+  margin-left:80px;
+}
+
+.hero-box h1{font-size:56px;}
+.hero-box p{font-style:italic;font-size:18px;}
+
+/* FOOTER */
+.lux-footer{
+  background:var(--footer);
+  color:#3f3a33;
+  padding:100px 80px;
+}
+
+.footer-grid{
+  display:grid;
+  grid-template-columns:1.2fr 1fr;
+  gap:120px;
+}
+
+.footer-left h3{
+  font-family:'Libre Baskerville',serif;
+  font-size:22px;
+  margin-bottom:26px;
+}
+
+.footer-left p{margin-bottom:22px;}
+
+.newsletter label{display:block;margin-bottom:8px;}
+
+.newsletter input{
+  width:100%;
+  border:none;
+  border-bottom:1px solid #3f3a33;
+  background:transparent;
+  padding:10px 0;
+  margin-bottom:25px;
+}
+
+.checkbox{display:flex;gap:10px;margin-bottom:30px;}
+
+.newsletter button{
+  padding:14px 42px;
+  border:1px solid #3f3a33;
+  background:transparent;
+  border-radius:40px;
+  cursor:pointer;
+}
+
+.footer-right p{margin-bottom:12px;}
+
+@media(max-width:768px){
+  header,section{padding:60px 30px;}
+  .split{grid-template-columns:1fr;}
+  .hero-box{margin-left:30px;}
+  .logo img{height:60px;}
+  .footer-grid{grid-template-columns:1fr;gap:60px;}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <div class="logo"><img src="images/logo.png"></div>
+  <nav>
+    <a href="#welcome">Sthala</a>
+    <a href="#hampi">Hampi</a>
+    <a href="#stay">Stay</a>
+    <a href="#dine">Dine</a>
+    <a href="#experiences">Experiences</a>
+    <a href="#wellness">Wellness</a>
+    <a href="#region">Discover</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Book Stay</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-box">
+    <h1>STHALA, HAMPI</h1>
+    <p>A Place That Endures</p>
+  </div>
+</section>
+
+<!-- WELCOME -->
+<section id="welcome" class="split">
+  <div>
+    <h2>Welcome to Sthala</h2>
+    <p>
+      Sthala is a luxury resort conceived as a place of pause, located along the quieter
+      river belt between Hospete and the Hampi heritage zone. Positioned outside the UNESCO
+      core area, the resort allows for heritage-sensitive development while offering
+      proximity to one of India’s most significant cultural landscapes.
+    </p>
+    <p>
+      The design philosophy is rooted in restraint—architecture responds gently to the
+      land, materials reflect regional traditions, and luxury is expressed through space,
+      calm, and thoughtful detail rather than excess.
+    </p>
+  </div>
+  <img src="images/courtyard.jpg">
+</section>
+
+<!-- HAMPI -->
+<section id="hampi" class="split">
+  <div>
+    <h2>The Land of Hampi</h2>
+    <p>
+      Once the capital of the Vijayanagara Empire, Hampi is a UNESCO World Heritage Site
+      known for its monumental temples, royal enclosures, water systems, and dramatic
+      boulder-strewn landscape.
+    </p>
+    <p>
+      Beyond its architectural significance, Hampi offers an immersive sense of time and
+      stillness—sunrise temple walks, riverbank moments by the Tungabhadra, and evenings
+      where the land itself becomes the experience.
+    </p>
+  </div>
+  <img src="images/place.jpg">
+</section>
+
+<!-- STAY -->
+<section id="stay">
+  <h2>Stay</h2>
+  <p>
+    Accommodation at Sthala is designed to balance privacy, comfort, and a strong
+    connection to place. Each category reflects a distinct way of experiencing the resort.
+  </p>
+
+  <div class="grid">
+
+    <div class="card">
+      <img src="images/nalukettu.jpg">
+      <h3>Nalukettu Rooms</h3>
+      <p><strong>480–520 sq. ft.</strong></p>
+      <p>
+        Inspired by traditional nalukettu courtyard homes, these rooms are inward-facing
+        and tranquil, offering a quiet retreat after days of exploration.
+      </p>
+      <ul>
+        <li>King-size bed with premium linens</li>
+        <li>Courtyard or garden views</li>
+        <li>Rain shower bathroom</li>
+        <li>Writing desk and seating area</li>
+        <li>High-speed Wi-Fi</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <img src="images/kuteera.jpg">
+      <h3>Kuteera Suites</h3>
+      <p><strong>800–950 sq. ft.</strong></p>
+      <p>
+        Designed for extended stays, Kuteera Suites feature generous interiors and private
+        verandas, encouraging slow, immersive living.
+      </p>
+      <ul>
+        <li>Separate living and sleeping areas</li>
+        <li>Private veranda</li>
+        <li>Deep soaking bathtub</li>
+        <li>Premium bath amenities</li>
+        <li>In-suite dining available</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <img src="images/raya.jpg">
+      <h3>Raya Presidential Suites</h3>
+      <p><strong>2,000–2,300 sq. ft.</strong></p>
+      <p>
+        The most exclusive accommodation at Sthala, designed as private residences with
+        complete seclusion and personalised service.
+      </p>
+      <ul>
+        <li>Private enclosed courtyard</li>
+        <li>Personal plunge pool</li>
+        <li>Living and dining spaces</li>
+        <li>Spa-style bathroom</li>
+        <li>Dedicated butler service</li>
+      </ul>
+    </div>
+
+  </div>
+</section>
+
+<!-- DINE -->
+<section id="dine">
+  <h2>Dine</h2>
+  <p>
+    Dining at Sthala is shaped by regional traditions, seasonal produce, and unhurried
+    experiences.
+  </p>
+
+  <div class="grid">
+    <div class="card">
+      <img src="images/bhojana.jpg">
+      <h3>Bhojana</h3>
+      <p>
+        An all-day dining restaurant offering South Indian and Indian cuisine in a warm,
+        welcoming setting designed for relaxed meals.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="images/kaala.jpg">
+      <h3>Kaala</h3>
+      <p>
+        A modern Indian fine-dining experience featuring seasonal tasting menus and
+        reservation-only service.
+      </p>
+    </div>
+
+    <div class="card">
+      <img src="images/anila.jpg">
+      <h3>Anila</h3>
+      <p>
+        A refined lounge and bar inspired by Indian botanicals, ideal for reflective
+        evenings and intimate conversations.
+      </p>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section id="experiences" class="split">
+  <img src="images/exp.jpg">
+  <div>
+    <h2>Curated Experiences</h2>
+    <p>
+      Experiences at Sthala are designed to connect guests deeply with the cultural,
+      historical, and natural context of Hampi, including heritage walks, river moments,
+      and artisan interactions.
+    </p>
+  </div>
+</section>
+
+<!-- WELLNESS -->
+<section id="wellness" class="split">
+  <div>
+    <h2>Wellness & Spa</h2>
+    <p>
+      Wellness at Sthala focuses on restoration and balance through personalised therapies,
+      yoga, and meditation spaces set within landscaped courtyards.
+    </p>
+  </div>
+  <img src="images/spa.jpg">
+</section>
+
+<!-- SHARED SPACES -->
+<section class="split">
+  <img src="images/courtyard.jpg">
+  <div>
+    <h2>Shared Spaces</h2>
+    <p>
+      Open courtyards, shaded walkways, and outdoor lounges create moments for reflection,
+      conversation, and unhurried time throughout the resort.
+    </p>
+  </div>
+</section>
+
+<!-- DISCOVER -->
+<section id="region" class="split">
+  <img src="images/gallery4.jpg">
+  <div>
+    <h2>Discover the Region</h2>
+    <p>
+      Beyond the monuments, the region offers vineyard visits, countryside drives, artisan
+      villages, and private river experiences curated by the concierge.
+    </p>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section id="gallery">
+  <h2>Gallery</h2>
+  <p>
+    A visual journey through Sthala—its architecture, interiors, landscapes, and defining
+    moments.
+  </p>
+  <div class="grid">
+    <img src="images/gallery1.jpg">
+    <img src="images/gallery2.jpg">
+    <img src="images/gallery3.jpg">
+    <img src="images/gallery4.jpg">
+  </div>
+</section>
+
+<footer id="contact" class="lux-footer">
+  <div class="footer-grid">
+    <div class="footer-left">
+      <h3>STHALA, HAMPI</h3>
+      <p>Subscribe to our newsletter</p>
+      <form class="newsletter">
+        <label>Email *</label>
+        <input type="email">
+        <div class="checkbox">
+          <input type="checkbox">
+          <label>Yes, subscribe me to your newsletter.</label>
+        </div>
+        <button>Submit</button>
+      </form>
+    </div>
+
+    <div class="footer-right">
+      <p>+91 8XX XXX XXXX</p>
+      <p>Privacy Policy</p>
+      <p>Accessibility Statement</p><br>
+      <p>reservations@sthalahampi.com</p>
+      <p>Hospete, Karnataka</p><br>
+      <small>© 2026 Sthala, Hampi</small>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
